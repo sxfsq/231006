@@ -234,3 +234,5 @@ tencentplaywebsite.gztv.com
 live.zzyxxw.com
 61.221.215.25
 bobohome.ignorelist.com
+1.193.63.22
+play.cmptp.fjgdwl.com

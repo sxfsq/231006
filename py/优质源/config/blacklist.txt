@@ -236,3 +236,4 @@ live.zzyxxw.com
 bobohome.ignorelist.com
 1.193.63.22
 play.cmptp.fjgdwl.com
+play.kankanlive.com
